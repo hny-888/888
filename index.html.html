@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>888 Photography</title>
+<meta name="claude:search" content="888 Photography is a white photo portfolio site with horizontally scrolling rows of large rounded photo cards, in a clean store-front style. Visitors browse photos and can get in touch by email.">
+<link href="https://fonts.googleapis.com/css2?family=League+Gothic&family=Inter:wght@400;600&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light;--bg:#fff;--soft:#f5f5f7;--ink:#000;--mute:#6e6e73;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+*{box-sizing:border-box;margin:0}
+html{scroll-behavior:smooth;scroll-padding-top:env(safe-area-inset-top,0px)}
+body{background:var(--bg);color:var(--ink);font:16px/1.5 -apple-system,BlinkMacSystemFont,Inter,sans-serif}
+a{color:inherit}
+nav,header,section,footer{padding-inline:max(20px,calc((100% - 1040px)/2))}
+nav{display:flex;justify-content:space-between;align-items:center;padding-block:10px}
+nav a{text-decoration:none;font-size:14px}
+.logo{font:44px/1 "League Gothic",Impact,sans-serif}
+header{padding-block:56px 36px}
+h1{font-size:clamp(32px,6vw,56px);line-height:1.1;letter-spacing:-.02em;max-width:16em}
+h1 span,h2 span{color:var(--mute)}
+h2{font-size:24px;margin-bottom:16px;letter-spacing:-.01em}
+section{padding-block:28px;background:var(--soft)}
+.row{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:20px}
+.links{display:flex;gap:20px;flex-wrap:wrap}
+.info{background:var(--bg);border-radius:18px;padding:24px}
+.info p{color:var(--mute)}
+p.lead{max-width:60ch;font-size:19px}
+.btn{display:inline-block;margin-top:20px;background:var(--ink);color:var(--bg);padding:10px 22px;border-radius:99px;text-decoration:none}
+figure{height:380px;border-radius:18px;background:var(--bg);display:flex;flex-direction:column;overflow:hidden}
+figure div{flex:1;display:grid;place-items:center;font:96px "League Gothic",Impact,sans-serif;color:#d2d2d7}
+figcaption{padding:18px 20px;font-weight:600}
+footer{padding-block:48px}
+</style>
+</head>
+<body>
+<nav><a class="logo" href="#top" aria-label="888 home">888</a><div class="links"><a href="#work">Work</a><a href="#categories">Categories</a><a href="#about">About</a><a href="#contact">Contact</a></div></nav>
+<header id="top"><h1>Photos. <span>Moments worth a second look.</span></h1></header>
+<section id="work"><h2>Latest. <span>Fresh from the camera.</span></h2>
+<div class="row">
+<figure><div>1</div><figcaption>Your first photo</figcaption></figure>
+<figure><div>2</div><figcaption>Your second photo</figcaption></figure>
+<figure><div>3</div><figcaption>Your third photo</figcaption></figure>
+<figure><div>4</div><figcaption>Your fourth photo</figcaption></figure>
+<figure><div>5</div><figcaption>Your fifth photo</figcaption></figure>
+<figure><div>6</div><figcaption>Your sixth photo</figcaption></figure>
+</div></section>
+<section style="background:var(--bg)"><h2>Favourites. <span>The ones to remember.</span></h2>
+<div class="row">
+<figure style="background:var(--soft)"><div>7</div><figcaption>Your seventh photo</figcaption></figure>
+<figure style="background:var(--soft)"><div>8</div><figcaption>Your eighth photo</figcaption></figure>
+<figure style="background:var(--soft)"><div>9</div><figcaption>Your ninth photo</figcaption></figure>
+</div></section>
+<section id="categories"><h2>Categories. <span>Browse by subject.</span></h2>
+<div class="row">
+<div class="info"><h3>Portraits</h3><p>People and faces.</p></div>
+<div class="info" ><h3>Nature</h3><p>Landscapes and skies.</p></div>
+<div class="info"><h3>Street</h3><p>Everyday life outdoors.</p></div>
+</div></section>
+<section id="about" style="background:var(--bg)"><h2>About. <span>Behind the camera.</span></h2>
+<p class="lead">I’m Hanan Malik, and this is 888, a home for my photography.</p>
+<a class="btn" href="#contact">Get in touch</a></section>
+<footer id="contact"><h2>Contact</h2><a href="mailto:abdulhananmaalik888@gmail.com">abdulhananmaalik888@gmail.com</a>
+<p style="color:var(--mute);margin-top:24px;font-size:13px">© 2026 888 Photography</p></footer>
+</body>
+</html>
